@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Sculptures at the Royal Academy - Contemporary Art Gallery</title>
+    <!-- Links to the external CSS file -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- 1. HEADER / NAVIGATION BAR -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>Royal Academy</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. HERO SECTION (Home) -->
+    <section id="home" class="hero">
+        <div class="container" style="display:flex; align-items:center;">
+            <div class="hero-content">
+                <h1>Contemporary Sculpture Art</h1>
+                <p>Bringing together traditional skills and modern creativity in a way that truly inspires.</p>
+                <a href="#gallery" class="cta-button">Explore Gallery</a>
+            </div>
+            <div class="hero-image">
+                <!-- Placeholder shape -->
+                <div class="sculpture-placeholder"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Our Art</h2>
+                    <p>With over two decades of experience in sculptural arts, we create pieces that speak to the soul and challenge conventional perspectives. Our work spans from intimate bronze figurines to monumental public installations.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>300+</h3>
+                            <p>Sculptures Created</p>
+                        </div>
+                        <div class="stat">
+                            <h3>20+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="artist-shape"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. GALLERY SECTION -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Featured Works</h2>
+            <div class="gallery-grid">
+                
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item">
+                    <div class="sculpture-card">
+                        <div class="card-image">
+                            <img src="images/bronze.jpg" alt="Bronze Bell" onerror="this.style.display='none'; this.parentNode.innerText='Image Not Found'">
+                        </div>
+                        <div class="card-content">
+                            <h3>Traditional Bell</h3>
+                            <p>Cultural Bronze Work</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item">
+                    <div class="sculpture-card">
+                        <div class="card-image">
+                            <img src="images/marble.jpg" alt="Marble Elephant" onerror="this.style.display='none'; this.parentNode.innerText='Image Not Found'">
+                        </div>
+                        <div class="card-content">
+                            <h3>Elephant</h3>
+                            <p>Marble & Buddha</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item">
+                    <div class="sculpture-card">
+                        <div class="card-image">
+                            <img src="images/wood.jpg" alt="Wooden Sculpture" onerror="this.style.display='none'; this.parentNode.innerText='Image Not Found'">
+                        </div>
+                        <div class="card-content">
+                            <h3>Norbu</h3>
+                            <p>Wooden Bond</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item">
+                    <div class="sculpture-card">
+                        <div class="card-image">
+                            <img src="images/glass.jpg" alt="Glass Stupa" onerror="this.style.display='none'; this.parentNode.innerText='Image Not Found'">
+                        </div>
+                        <div class="card-content">
+                            <h3>Stupa</h3>
+                            <p>Traditional Form</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item">
+                    <div class="sculpture-card">
+                        <div class="card-image">
+                            <img src="images/ceramic.jpg" alt="Ceramic" onerror="this.style.display='none'; this.parentNode.innerText='Image Not Found'">
+                        </div>
+                        <div class="card-content">
+                            <h3>Dungkar</h3>
+                            <p>Ceramic Conch</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item">
+                    <div class="sculpture-card">
+                        <div class="card-image">
+                            <img src="images/steel.jpg" alt="Steel Bowl" onerror="this.style.display='none'; this.parentNode.innerText='Image Not Found'">
+                        </div>
+                        <div class="card-content">
+                            <h3>Dhapa</h3>
+                            <p>Modern Steel</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SERVICES SECTION -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Custom Commissions</h3>
+                    <p>Personalized sculptures tailored to your vision and space requirements.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Art Restoration</h3>
+                    <p>Professional restoration services for damaged or aged sculptures.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Art Consultation</h3>
+                    <p>Expert guidance on sculpture selection and placement for collectors.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Workshops</h3>
+                    <p>Learn sculptural techniques through hands-on workshops and classes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Studio Address</h3>
+                    <p>123 Art District Avenue<br>Creative Quarter, NY 10001</p>
+                    <br>
+                    <h3>Contact Info</h3>
+                    <p>+1 (555) 123-4567</p>
+                    <p>info@artisansculptures.com</p>
+                    <br>
+                    <h3>Hours</h3>
+                    <p>Mon-Fri: 9AM-6PM</p>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Royal Academy</h3>
+                    <p>Creating timeless art that inspires and transforms spaces through the beauty of sculptural form.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <p>Instagram | Facebook | Twitter</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sculptures at the Royal Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
